@@ -1,3 +1,25 @@
+# FCNPC — Rust port (Fase 8)
+
+> **Rust rewrite** for [samp-server-rust](https://github.com/NathanKanaeru/samp-rust),
+> clean-room from `FCNPC.inc` (include 207) on top of the server NPC core
+> (original C++ source not copied). Source: [`rust/crates/plugin-fcnpc`](rust/crates/plugin-fcnpc)
+> — 179 natives / 24 forwards registered, 162 implemented as server-side
+> state/tick (create/spawn/GoTo/AimAt/weapon/playback .rec/move path),
+> 17 explicitly unsupported (node system, collision, tab list).
+> **Limit:** the plugin ABI has no NPC surface yet, so NPCs are
+> server-side state entities and are **not visible to clients**.
+> QA: 4 tests; see [`rust/crates/plugin-fcnpc/QA-LEDGER.md`](rust/crates/plugin-fcnpc/QA-LEDGER.md).
+> Build: `cd rust && cargo build --release -p plugin-fcnpc`, or
+> static-link via the server `plugin-fcnpc` feature.
+>
+> Credits: original FCNPC by **OrMisicL**, contributor **ziggi**.
+> Licence: Apache-2.0 (unchanged, see [LICENSE](LICENSE)). Fork of
+> [ziggi/FCNPC](https://github.com/ziggi/FCNPC); original docs below.
+
+---
+
+---
+
 FCNPC - Fully Controllable NPC
 ==============================
 [![GitHub version](https://badge.fury.io/gh/ziggi%2FFCNPC.svg)](https://badge.fury.io/gh/ziggi%2FFCNPC) [![Build Status](https://travis-ci.org/ziggi/FCNPC.svg?branch=master)](https://travis-ci.org/ziggi/FCNPC) [![Build status](https://ci.appveyor.com/api/projects/status/e4cbhqdflr97arti?svg=true)](https://ci.appveyor.com/project/ziggi/fcnpc)

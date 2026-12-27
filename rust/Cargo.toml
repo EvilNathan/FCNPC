@@ -1,0 +1,6 @@
+[workspace]
+resolver="2"
+members=["crates/samp-plugin-abi","crates/plugin-fcnpc","crates/samp-plugin-sdk","crates/samp-server-world","crates/samp-server-protocol","crates/samp-server-net"]
+
+[profile.release]
+debug=false

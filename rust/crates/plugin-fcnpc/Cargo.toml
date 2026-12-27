@@ -1,0 +1,16 @@
+[package]
+name = "plugin-fcnpc"
+version = "2.0.7"
+edition = "2021"
+description = "FCNPC ditulis ulang Rust di ABI plugin Fase 8 di atas NPC core server"
+license = "Apache-2.0"
+[lib]
+name = "plugin_fcnpc"
+crate-type = ["cdylib", "rlib"]
+[dependencies]
+samp-plugin-sdk = { path = "../samp-plugin-sdk" }
+samp-server-world = { path = "../samp-server-world" }
+
+[features]
+default = []  # cdylib mandiri: cargo build -p <crate> --features export (default on = duplicate symbol saat static-link banyak plugin)
+export = []

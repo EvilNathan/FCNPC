@@ -1,0 +1,13 @@
+[package]
+name = "samp-server-world"
+version = "0.1.0"
+edition = "2021"
+description = "Crate 3 samp-server-rust: pool + stream + sync + artwork + NPC (Fase 3.3)"
+
+[dependencies]
+samp-server-protocol = { path = "../samp-server-protocol" }
+samp-server-net = { path = "../samp-server-net" }
+# LZMA1 raw untuk artwork 0.3DL (Fase 4c-C): pure Rust, mendukung
+# props lc3/lp0/pb2 + dict 64K + end-marker OFF (diverifikasi vs
+# python lzma FORMAT_RAW, lihat lzma.rs).
+lzma-rust = "0.1"

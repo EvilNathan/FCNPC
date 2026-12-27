@@ -1,0 +1,10 @@
+[package]
+name = "samp-server-net"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+samp-server-protocol = { path = "../samp-server-protocol" }
+
+[dev-dependencies]
+samp-server-protocol = { path = "../samp-server-protocol" }
